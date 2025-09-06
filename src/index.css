@@ -1,0 +1,17 @@
+/* src/index.css */
+
+/* Smooth scrolling for react-scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Offset for fixed navbar */
+section {
+  scroll-margin-top: 80px;
+}
+
+/* Optional: tweak Bootstrap defaults */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8f9fa;
+}
